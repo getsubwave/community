@@ -10,6 +10,8 @@
     "Navidrome"
   ],
   "repo": "https://github.com/blender50/subwave-request-radio",
+  "icon": "https://raw.githubusercontent.com/blender50/subwave-request-radio/main/docs/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/blender50/subwave-request-radio/main/docs/img/card.png",
   "featured": false,
   "submitted": "2026-12-14"
 }
