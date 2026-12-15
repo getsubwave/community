@@ -1,0 +1,17 @@
+{
+  "name": "Request Radio",
+  "url": "https://github.com/blender50/subwave-request-radio",
+  "type": "integration",
+  "description": "A sidecar that turns listener requests into DJ-style runs. Ask for an artist, a song, a country (\"Canadian music\") or a genre, and it plays the request next and follows it with tracks in the same vein. For Navidrome stations; Docker image and Unraid template. MIT.",
+  "author": "@blender50",
+  "platforms": [
+    "Docker",
+    "Unraid",
+    "Navidrome"
+  ],
+  "repo": "https://github.com/blender50/subwave-request-radio",
+  "icon": "https://raw.githubusercontent.com/blender50/subwave-request-radio/main/docs/icon.png",
+  "screenshot": "https://raw.githubusercontent.com/blender50/subwave-request-radio/main/docs/img/card.png",
+  "featured": false,
+  "submitted": "2026-12-14"
+}
