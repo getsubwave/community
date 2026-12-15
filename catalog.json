@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T01:10:20.163Z",
+  "generatedAt": "2026-12-15T14:57:55.666Z",
   "skills": [
     {
       "slug": "commute-check-in",
@@ -797,6 +797,20 @@
       "description": "Plays a variety of music that spans all genres and decades. You'll never know what you'll hear next.",
       "featured": false,
       "submitted": "2026-07-19"
+    },
+    {
+      "slug": "gt-radio",
+      "name": "GT Radio",
+      "url": "https://gtradio.goodetrakz.com",
+      "operator": "Goode Trakz",
+      "location": "Los Angeles, United States",
+      "country": "United States",
+      "lat": 34.0522,
+      "lon": -118.2437,
+      "genre": "hip-hop / R&B",
+      "description": "The Goode Trakz label station: Killah Trakz, SassySingz and the wider family, from clean morning edits and instrumental weekends to raw after-dark cuts.",
+      "featured": false,
+      "submitted": "2026-12-15"
     },
     {
       "slug": "juho-station",
