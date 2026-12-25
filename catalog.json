@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T15:01:06.089Z",
+  "generatedAt": "2026-12-25T16:46:24.652Z",
   "skills": [
     {
       "slug": "commute-check-in",
@@ -839,6 +839,19 @@
       "description": "Punjabi all day — an AI DJ picking the tracks and talking between them.",
       "featured": false,
       "submitted": "2026-07-08"
+    },
+    {
+      "slug": "orpheu-s-waves",
+      "name": "Orpheu's Waves",
+      "url": "https://radio.orpheu.dev",
+      "operator": "@0rp3u",
+      "location": "Lisbon, Portugal",
+      "country": "Portugal",
+      "lat": 38.72,
+      "lon": -9.14,
+      "genre": "Rock, punk, ambient, classical",
+      "featured": false,
+      "submitted": "2026-12-23"
     },
     {
       "slug": "radio-bartek",
