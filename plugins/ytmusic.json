@@ -1,0 +1,12 @@
+{
+  "name": "YouTube Music",
+  "plugin": "ytmusic",
+  "connectsTo": "Your YouTube Music playlists",
+  "repo": "https://github.com/perminder-klair/subwave-source-ytmusic",
+  "apiVersion": 1,
+  "description": "Plays your public or unlisted YouTube Music playlists, no account needed. Unofficial and against YouTube's terms: for a private household station only, never a public one. Runs YouTube's own player script inside the router to unlock audio.",
+  "author": "@perminder-klair",
+  "conformance": { "pass": 19, "warn": 1, "fail": 0, "skip": 3 },
+  "hostFiles": false,
+  "submitted": "2026-12-27"
+}
