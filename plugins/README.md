@@ -79,6 +79,8 @@ Read the code at the linked version before merging:
 - It talks only to what `connectsTo` says: no other hosts, no telemetry.
 - It downloads and runs no further code (no `eval`, `Function`, `child_process`, or dynamic
   `import()` of a URL).
+  One exception: a plugin may run the player script of the service it connects to, when audio
+  can't be unlocked without it, and only if both its README and the listing's `description` say so.
 - It reads files only under its configured path (if `hostFiles`) and writes only under
   `ctx.dataDir`.
 - The manifest in the repo matches the entry (`plugin`, `apiVersion`).
