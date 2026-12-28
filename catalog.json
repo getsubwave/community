@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T00:26:47.796Z",
+  "generatedAt": "2026-12-28T13:10:29.239Z",
   "skills": [
     {
       "slug": "commute-check-in",
@@ -799,6 +799,20 @@
       "submitted": "2026-07-19"
     },
     {
+      "slug": "fr-quence-garage",
+      "name": "Fréquence Garage",
+      "url": "https://radio.acurastation.synology.me",
+      "operator": "Johann",
+      "location": "Lentigny, Switzerland",
+      "country": "Switzerland",
+      "lat": 46.806,
+      "lon": 7.162,
+      "genre": "Eclectic / Multi-genre / Musical discovery",
+      "description": "Somewhere between a record store, a midnight garage and an underground radio station. Broadcasting from Switzerland, Fréquence Garage explores decades of music across genres, blending timeless classics, hidden gems and unexpected discoveries with French-speaking AI DJs, themed radio shows and a passion for music without boundaries.",
+      "featured": false,
+      "submitted": "2026-12-27"
+    },
+    {
       "slug": "gt-radio",
       "name": "GT Radio",
       "url": "https://gtradio.goodetrakz.com",
@@ -1015,6 +1029,22 @@
       "screenshot": "https://raw.githubusercontent.com/blender50/subwave-request-radio/main/docs/img/card.png",
       "featured": false,
       "submitted": "2026-12-14"
+    },
+    {
+      "slug": "station-admin-for-subwave",
+      "name": "Station Admin for SubWave",
+      "url": "https://github.com/aussiemike-au/subwave-admin",
+      "type": "mobile",
+      "description": "Run your SUB/WAVE station from your phone: see what's on air, shape the next mix, pick tracks, fire jingles on cue, take over the schedule and check listeners and health. Pairs with a device code, no admin password. Free and open source. iPhone beta on TestFlight; Android soon.",
+      "author": "@aussiemike-au",
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "icon": "https://raw.githubusercontent.com/aussiemike-au/subwave-admin/main/docs/store/icon-512.png",
+      "screenshot": "https://raw.githubusercontent.com/aussiemike-au/subwave-admin/main/docs/store/card-16x10.png",
+      "featured": false,
+      "submitted": "2026-12-26"
     },
     {
       "slug": "sub-wave-e-ink-display-for-trmnl",
