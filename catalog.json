@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T13:19:19.283Z",
+  "generatedAt": "2026-12-28T20:52:55.646Z",
   "skills": [
     {
       "slug": "commute-check-in",
@@ -727,6 +727,20 @@
       "description": "Neon-lit synthwave and Bollywood nostalgia in the same rotation, drifting into ambient once the hour gets late. Run out of Navi Mumbai by rklab.",
       "featured": false,
       "submitted": "2026-08-10"
+    },
+    {
+      "slug": "deepthought-fm",
+      "name": "Deepthought FM",
+      "url": "https://deepthoughtfm.ddns.net",
+      "operator": "@smiddy74-rgb",
+      "location": "Kilkenny, Ireland",
+      "country": "Ireland",
+      "lat": 52.654144,
+      "lon": -7.244788,
+      "genre": "Eclectic mix: 80s, 90s, rock, soul, hip hop, chill",
+      "description": "A one-person station from Kilkenny with AI DJs and a different show for every part of the day. Expect 80s and 90s nights, classic rock, soul and funk, Friday hip hop, and slow, mellow music through the night.",
+      "featured": false,
+      "submitted": "2026-12-28"
     },
     {
       "slug": "east-beach-radio",
