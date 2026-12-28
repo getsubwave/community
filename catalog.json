@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T13:10:29.239Z",
+  "generatedAt": "2026-12-28T13:19:19.283Z",
   "skills": [
     {
       "slug": "commute-check-in",
@@ -745,7 +745,7 @@
     {
       "slug": "echo-fm",
       "name": "echo fm",
-      "url": "https://echofm.fr",
+      "url": "https://api.echofm.fr",
       "operator": "nonop",
       "location": "Marseille, France",
       "country": "France",
