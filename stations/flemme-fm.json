@@ -1,0 +1,13 @@
+{
+  "name": "Flemme FM",
+  "url": "https://flemmefm.tech",
+  "operator": "@polotosaure",
+  "location": "Rennes",
+  "country": "France",
+  "lat": 48.083328,
+  "lon": -1.68333,
+  "genre": "Mixed",
+  "description": "Radio personnelle sans pub, animée par une IA. Hubert, Simone et Viktor piochent dans ma bibliothèque musicale : doux le matin, groove la journée, funk à l'apéro, synthwave la nuit.",
+  "featured": false,
+  "submitted": "2026-12-28"
+}

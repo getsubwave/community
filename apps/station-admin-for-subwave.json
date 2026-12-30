@@ -1,0 +1,15 @@
+{
+  "name": "Station Admin for SubWave",
+  "url": "https://github.com/aussiemike-au/subwave-admin",
+  "type": "mobile",
+  "description": "Run your SUB/WAVE station from your phone: see what's on air, shape the next mix, pick tracks, fire jingles on cue, take over the schedule and check listeners and health. Pairs with a device code, no admin password. Free and open source. iPhone beta on TestFlight; Android soon.",
+  "author": "@aussiemike-au",
+  "platforms": [
+    "iOS",
+    "Android"
+  ],
+  "icon": "https://raw.githubusercontent.com/aussiemike-au/subwave-admin/main/docs/store/icon-512.png",
+  "screenshot": "https://raw.githubusercontent.com/aussiemike-au/subwave-admin/main/docs/store/card-16x10.png",
+  "featured": false,
+  "submitted": "2026-12-26"
+}

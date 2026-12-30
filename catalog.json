@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T00:26:47.796Z",
+  "generatedAt": "2026-12-29T12:51:20.300Z",
   "skills": [
     {
       "slug": "commute-check-in",
@@ -729,6 +729,20 @@
       "submitted": "2026-08-10"
     },
     {
+      "slug": "deepthought-fm",
+      "name": "Deepthought FM",
+      "url": "https://deepthoughtfm.ddns.net",
+      "operator": "@smiddy74-rgb",
+      "location": "Kilkenny, Ireland",
+      "country": "Ireland",
+      "lat": 52.654144,
+      "lon": -7.244788,
+      "genre": "Eclectic mix: 80s, 90s, rock, soul, hip hop, chill",
+      "description": "A one-person station from Kilkenny with AI DJs and a different show for every part of the day. Expect 80s and 90s nights, classic rock, soul and funk, Friday hip hop, and slow, mellow music through the night.",
+      "featured": false,
+      "submitted": "2026-12-28"
+    },
+    {
       "slug": "east-beach-radio",
       "name": "East Beach Radio",
       "url": "https://radio.judsonsystems.com",
@@ -745,7 +759,7 @@
     {
       "slug": "echo-fm",
       "name": "echo fm",
-      "url": "https://echofm.fr",
+      "url": "https://api.echofm.fr",
       "operator": "nonop",
       "location": "Marseille, France",
       "country": "France",
@@ -765,8 +779,8 @@
       "country": "Australia",
       "lat": -37.81,
       "lon": 144.96,
-      "genre": "All Genres",
-      "description": "Eclectic by design, electronic at heart. This station moves freely across genres, but its backbone is a deep, extensive library of Progressive House, Techno, and Trance — surfacing often enough to give the whole mix its own distinct pulse. Whatever else is in rotation, the dance floor is never far away.",
+      "genre": "Progressive House",
+      "description": "Equinox Radio is an independent 24/7 progressive house station from Melbourne, Australia: deep, melodic and peak-time progressive, programmed like a DJ set and timed to the European evening. Hosted by AI DJs Tom and Emma, with a weekly guide to international DJs playing Melbourne.",
       "featured": false,
       "submitted": "2026-08-09"
     },
@@ -785,6 +799,20 @@
       "submitted": "2026-11-02"
     },
     {
+      "slug": "flemme-fm",
+      "name": "Flemme FM",
+      "url": "https://flemmefm.tech",
+      "operator": "@polotosaure",
+      "location": "Rennes",
+      "country": "France",
+      "lat": 48.083328,
+      "lon": -1.68333,
+      "genre": "Mixed",
+      "description": "Radio personnelle sans pub, animée par une IA. Hubert, Simone et Viktor piochent dans ma bibliothèque musicale : doux le matin, groove la journée, funk à l'apéro, synthwave la nuit.",
+      "featured": false,
+      "submitted": "2026-12-28"
+    },
+    {
       "slug": "foggymtndrifter-fm",
       "name": "FoggyMtnDrifter FM",
       "url": "https://radio.foggymtndrifter.com",
@@ -797,6 +825,20 @@
       "description": "Plays a variety of music that spans all genres and decades. You'll never know what you'll hear next.",
       "featured": false,
       "submitted": "2026-07-19"
+    },
+    {
+      "slug": "fr-quence-garage",
+      "name": "Fréquence Garage",
+      "url": "https://radio.acurastation.synology.me",
+      "operator": "Johann",
+      "location": "Lentigny, Switzerland",
+      "country": "Switzerland",
+      "lat": 46.806,
+      "lon": 7.162,
+      "genre": "Eclectic / Multi-genre / Musical discovery",
+      "description": "Somewhere between a record store, a midnight garage and an underground radio station. Broadcasting from Switzerland, Fréquence Garage explores decades of music across genres, blending timeless classics, hidden gems and unexpected discoveries with French-speaking AI DJs, themed radio shows and a passion for music without boundaries.",
+      "featured": false,
+      "submitted": "2026-12-27"
     },
     {
       "slug": "gt-radio",
@@ -1015,6 +1057,22 @@
       "screenshot": "https://raw.githubusercontent.com/blender50/subwave-request-radio/main/docs/img/card.png",
       "featured": false,
       "submitted": "2026-12-14"
+    },
+    {
+      "slug": "station-admin-for-subwave",
+      "name": "Station Admin for SubWave",
+      "url": "https://github.com/aussiemike-au/subwave-admin",
+      "type": "mobile",
+      "description": "Run your SUB/WAVE station from your phone: see what's on air, shape the next mix, pick tracks, fire jingles on cue, take over the schedule and check listeners and health. Pairs with a device code, no admin password. Free and open source. iPhone beta on TestFlight; Android soon.",
+      "author": "@aussiemike-au",
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "icon": "https://raw.githubusercontent.com/aussiemike-au/subwave-admin/main/docs/store/icon-512.png",
+      "screenshot": "https://raw.githubusercontent.com/aussiemike-au/subwave-admin/main/docs/store/card-16x10.png",
+      "featured": false,
+      "submitted": "2026-12-26"
     },
     {
       "slug": "sub-wave-e-ink-display-for-trmnl",
